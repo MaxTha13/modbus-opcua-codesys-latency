@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Symbolconfiguration xmlns="http://www.3s-software.com/schemas/Symbolconfiguration.xsd">
+  <Header>
+    <Version>3.5.14.0</Version>
+    <SymbolConfigObject version="4.8.0.0" runtimeid="3.5.22.40" libversion="4.6.0.0" compiler="3.5.22.40" lmm="3.5.22.40" profile="CODESYS V3.5 SP22 Patch 4+" settings="SupportOPCUA, LayoutCalculator=OptimizedClientSideLayoutCalculator" />
+    <ProjectInfo name="tezy" devicename="Device" appname="Application" />
+  </Header>
+  <TypeList>
+    <TypeSimple name="T_WORD" size="2" swapsize="2" typeclass="Word" iecname="WORD" />
+    <TypeArray name="T_ARRAY__0__99__OF_WORD" size="200" nativesize="200" typeclass="Array" iecname="ARRAY [0..99] OF WORD" basetype="T_WORD">
+      <ArrayDim minrange="0" maxrange="99" />
+    </TypeArray>
+  </TypeList>
+  <NodeList>
+    <Node name="Application">
+      <Node name="GVL">
+        <Node name="aData" type="T_ARRAY__0__99__OF_WORD" access="ReadWrite" />
+        <Node name="w000" type="T_WORD" access="ReadWrite" />
+        <Node name="w001" type="T_WORD" access="ReadWrite" />
+        <Node name="w002" type="T_WORD" access="ReadWrite" />
+        <Node name="w003" type="T_WORD" access="ReadWrite" />
+        <Node name="w004" type="T_WORD" access="ReadWrite" />
+        <Node name="w005" type="T_WORD" access="ReadWrite" />
+        <Node name="w006" type="T_WORD" access="ReadWrite" />
+        <Node name="w007" type="T_WORD" access="ReadWrite" />
+        <Node name="w008" type="T_WORD" access="ReadWrite" />
+        <Node name="w009" type="T_WORD" access="ReadWrite" />
+        <Node name="w010" type="T_WORD" access="ReadWrite" />
+        <Node name="w011" type="T_WORD" access="ReadWrite" />
+        <Node name="w012" type="T_WORD" access="ReadWrite" />
+        <Node name="w013" type="T_WORD" access="ReadWrite" />
+        <Node name="w014" type="T_WORD" access="ReadWrite" />
+        <Node name="w015" type="T_WORD" access="ReadWrite" />
+        <Node name="w016" type="T_WORD" access="ReadWrite" />
+        <Node name="w017" type="T_WORD" access="ReadWrite" />
+        <Node name="w018" type="T_WORD" access="ReadWrite" />
+        <Node name="w019" type="T_WORD" access="ReadWrite" />
+        <Node name="w020" type="T_WORD" access="ReadWrite" />
+        <Node name="w021" type="T_WORD" access="ReadWrite" />
+        <Node name="w022" type="T_WORD" access="ReadWrite" />
+        <Node name="w023" type="T_WORD" access="ReadWrite" />
+        <Node name="w024" type="T_WORD" access="ReadWrite" />
+        <Node name="w025" type="T_WORD" access="ReadWrite" />
+        <Node name="w026" type="T_WORD" access="ReadWrite" />
+        <Node name="w027" type="T_WORD" access="ReadWrite" />
+        <Node name="w028" type="T_WORD" access="ReadWrite" />
+        <Node name="w029" type="T_WORD" access="ReadWrite" />
+        <Node name="w030" type="T_WORD" access="ReadWrite" />
+        <Node name="w031" type="T_WORD" access="ReadWrite" />
+        <Node name="w032" type="T_WORD" access="ReadWrite" />
+        <Node name="w033" type="T_WORD" access="ReadWrite" />
+        <Node name="w034" type="T_WORD" access="ReadWrite" />
+        <Node name="w035" type="T_WORD" access="ReadWrite" />
+        <Node name="w036" type="T_WORD" access="ReadWrite" />
+        <Node name="w037" type="T_WORD" access="ReadWrite" />
+        <Node name="w038" type="T_WORD" access="ReadWrite" />
+        <Node name="w039" type="T_WORD" access="ReadWrite" />
+        <Node name="w040" type="T_WORD" access="ReadWrite" />
+        <Node name="w041" type="T_WORD" access="ReadWrite" />
+        <Node name="w042" type="T_WORD" access="ReadWrite" />
+        <Node name="w043" type="T_WORD" access="ReadWrite" />
+        <Node name="w044" type="T_WORD" access="ReadWrite" />
+        <Node name="w045" type="T_WORD" access="ReadWrite" />
+        <Node name="w046" type="T_WORD" access="ReadWrite" />
+        <Node name="w047" type="T_WORD" access="ReadWrite" />
+        <Node name="w048" type="T_WORD" access="ReadWrite" />
+        <Node name="w049" type="T_WORD" access="ReadWrite" />
+        <Node name="w050" type="T_WORD" access="ReadWrite" />
+        <Node name="w051" type="T_WORD" access="ReadWrite" />
+        <Node name="w052" type="T_WORD" access="ReadWrite" />
+        <Node name="w053" type="T_WORD" access="ReadWrite" />
+        <Node name="w054" type="T_WORD" access="ReadWrite" />
+        <Node name="w055" type="T_WORD" access="ReadWrite" />
+        <Node name="w056" type="T_WORD" access="ReadWrite" />
+        <Node name="w057" type="T_WORD" access="ReadWrite" />
+        <Node name="w058" type="T_WORD" access="ReadWrite" />
+        <Node name="w059" type="T_WORD" access="ReadWrite" />
+        <Node name="w060" type="T_WORD" access="ReadWrite" />
+        <Node name="w061" type="T_WORD" access="ReadWrite" />
+        <Node name="w062" type="T_WORD" access="ReadWrite" />
+        <Node name="w063" type="T_WORD" access="ReadWrite" />
+        <Node name="w064" type="T_WORD" access="ReadWrite" />
+        <Node name="w065" type="T_WORD" access="ReadWrite" />
+        <Node name="w066" type="T_WORD" access="ReadWrite" />
+        <Node name="w067" type="T_WORD" access="ReadWrite" />
+        <Node name="w068" type="T_WORD" access="ReadWrite" />
+        <Node name="w069" type="T_WORD" access="ReadWrite" />
+        <Node name="w070" type="T_WORD" access="ReadWrite" />
+        <Node name="w071" type="T_WORD" access="ReadWrite" />
+        <Node name="w072" type="T_WORD" access="ReadWrite" />
+        <Node name="w073" type="T_WORD" access="ReadWrite" />
+        <Node name="w074" type="T_WORD" access="ReadWrite" />
+        <Node name="w075" type="T_WORD" access="ReadWrite" />
+        <Node name="w076" type="T_WORD" access="ReadWrite" />
+        <Node name="w077" type="T_WORD" access="ReadWrite" />
+        <Node name="w078" type="T_WORD" access="ReadWrite" />
+        <Node name="w079" type="T_WORD" access="ReadWrite" />
+        <Node name="w080" type="T_WORD" access="ReadWrite" />
+        <Node name="w081" type="T_WORD" access="ReadWrite" />
+        <Node name="w082" type="T_WORD" access="ReadWrite" />
+        <Node name="w083" type="T_WORD" access="ReadWrite" />
+        <Node name="w084" type="T_WORD" access="ReadWrite" />
+        <Node name="w085" type="T_WORD" access="ReadWrite" />
+        <Node name="w086" type="T_WORD" access="ReadWrite" />
+        <Node name="w087" type="T_WORD" access="ReadWrite" />
+        <Node name="w088" type="T_WORD" access="ReadWrite" />
+        <Node name="w089" type="T_WORD" access="ReadWrite" />
+        <Node name="w090" type="T_WORD" access="ReadWrite" />
+        <Node name="w091" type="T_WORD" access="ReadWrite" />
+        <Node name="w092" type="T_WORD" access="ReadWrite" />
+        <Node name="w093" type="T_WORD" access="ReadWrite" />
+        <Node name="w094" type="T_WORD" access="ReadWrite" />
+        <Node name="w095" type="T_WORD" access="ReadWrite" />
+        <Node name="w096" type="T_WORD" access="ReadWrite" />
+        <Node name="w097" type="T_WORD" access="ReadWrite" />
+        <Node name="w098" type="T_WORD" access="ReadWrite" />
+        <Node name="w099" type="T_WORD" access="ReadWrite" />
+      </Node>
+    </Node>
+  </NodeList>
+</Symbolconfiguration>
